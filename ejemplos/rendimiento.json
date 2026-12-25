@@ -1,0 +1,31 @@
+{
+ "busqueda_ms": {
+  "p50": 31.8,
+  "p95": 295.3
+ },
+ "30_laminas_scrub_ms": {
+  "p50": 49.9,
+  "p95": 74
+ },
+ "30_laminas_edicion_ms": {
+  "p50": 33.3,
+  "p95": 50.6
+ },
+ "clip-1080_reproduccion_ms_por_cuadro": {
+  "p50": 16.7,
+  "p95": 16.8
+ },
+ "clip-1080_scrub_ms": {
+  "p50": 33.3,
+  "p95": 33.5
+ },
+ "clip-4k_reproduccion_ms_por_cuadro": {
+  "p50": 16.7,
+  "p95": 16.8
+ },
+ "clip-4k_scrub_ms": {
+  "p50": 33.3,
+  "p95": 33.7
+ },
+ "equipo": "AMD Ryzen 5 7530U with Radeon Graphics, 15 GB, Chrome 159.0.8154.110 sin ventana"
+}

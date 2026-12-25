@@ -1,0 +1,5 @@
+import { createRoot } from 'react-dom/client';
+import '@fontsource-variable/bricolage-grotesque'; import '@fontsource-variable/figtree'; import '@fontsource-variable/figtree/wght-italic.css'; import '@fontsource-variable/archivo'; import '@fontsource-variable/archivo/wght-italic.css'; import '@fontsource-variable/oswald'; import '@fontsource-variable/fraunces'; import '@fontsource-variable/fraunces/wght-italic.css'; import '@fontsource-variable/playfair-display'; import '@fontsource-variable/playfair-display/wght-italic.css'; import '@fontsource-variable/space-grotesk'; import '@fontsource-variable/lora'; import '@fontsource-variable/lora/wght-italic.css'; import '@fontsource-variable/caveat'; import '@fontsource-variable/jetbrains-mono';
+import '@fontsource/anton'; import '@fontsource/barlow-condensed/500.css'; import '@fontsource/barlow-condensed/700.css';
+import './compat.ts'; import './styles.css'; import { App } from './ui/App.tsx';
+createRoot(document.getElementById('root')!).render(<App />);
